@@ -1,6 +1,8 @@
 MIT License
 
 Copyright (c) 2023 NeoForged project
+and
+Copyright (c) 2026 BoundedDevs
 
 This license applies to the template files as supplied by github.com/NeoForged/MDK
 
